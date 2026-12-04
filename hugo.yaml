@@ -7,6 +7,9 @@ params:
   defaultTheme: auto
   ShowReadingTime: true
   ShowCodeCopyButtons: true
+  homeInfoParams:
+    Title: "Learning Cybersecurity in Public"
+    Content: "Notes, thoughts, labs and projects from my Cybersecurity Training."
 menu:
   main:
     - name: Posts
