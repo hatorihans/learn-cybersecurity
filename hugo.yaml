@@ -1,4 +1,17 @@
-baseURL: https://example.org/
+baseURL: https://hatorihans.github.io/learn-cybersecurity/
 locale: en-us
-title: My New Hugo Project
+defaultContentLanguage: en
+title: Cybersecurity with hatorihans 
 theme: PaperMod
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+menu:
+  main:
+    - name: Posts
+      pageRef: /posts
+      weight: 10
+    - name: Projects
+      pageRef: /projects
+      weight: 20
